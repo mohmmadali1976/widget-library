@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Host Website</title>
+    <style>
+      body { font-family: sans-serif; padding: 20px; }
+      h1 { color: #333; }
+      #my-widget-container { border: 2px dashed #007bff; padding: 20px; margin-top: 20px; }
+      p { color: #555; }
+    </style>
+  </head>
+  <body>
+    <h1>Welcome to a Third-Party Website</h1>
+    <p>This is a standard webpage. The widget below will be loaded dynamically.</p>
+
+    <!-- This is the target container for our widget -->
+    <div id="my-widget-container">
+      <p>Widget will load here...</p>
+    </div>
+
+    <!-- This is the embed script the user would paste -->
+    <script src="./loader.js" data-target-id="my-widget-container" data-widget-id="widget-123" async defer></script>
+  </body>
+</html>
